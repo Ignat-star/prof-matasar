@@ -1,0 +1,8 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local developer / agent tooling state
+.gemini/repo-profile.json
+.gku/
+.tasks/
