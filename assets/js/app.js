@@ -224,7 +224,7 @@
   const shareStatus = document.getElementById('share-status');
   if (shareBtn && shareStatus) {
     shareBtn.addEventListener('click', async () => {
-      const url = window.location.href;
+      const url = window.location.href.split('#')[0];
       try {
         await navigator.clipboard.writeText(url);
         shareStatus.textContent = 'Посилання скопійовано.';
